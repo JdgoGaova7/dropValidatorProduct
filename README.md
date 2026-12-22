@@ -104,7 +104,7 @@ Veredicto:
 
 ## Deploy
 
-1. Subí el repo a GitHub (`Gaova777/dropValidatorProduct`).
+1. Subí el repo a GitHub (`JdgoGaova7/dropValidatorProduct`).
 2. Conectá el proyecto en Vercel — autodetecta Next.js.
 3. Configurá las env vars de Supabase si querés persistir.
 4. Cada push a `main` redeploya automáticamente.
